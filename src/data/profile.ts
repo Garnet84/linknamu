@@ -14,8 +14,9 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-  name: "홍길동",
-  bio: "세계 최강 바이브코더",
+  name: "최개발",
+  bio: "풀스택 개발자 : 요즘은 ai 개발에 관심이 많아요",
+  image: "/profile.jpg",
   links: [
     { id: "github", title: "GitHub", url: "https://github.com" },
     { id: "blog", title: "블로그", url: "https://velog.io" },
